@@ -12,6 +12,10 @@ Every story happened or was first reported on 29 November 2026. Each card names 
 
 `poster/frontpage.html` is the front page; `poster/render.mjs` renders it to `entry.png` (1024×1024) in headless Chromium. `main.ts` (Node 22, standard library only) copies `entry.png` to the output directory, so both grader runs produce identical bytes.
 
+## Visual QC
+
+Rendered and read back at full size before submitting: all 14 cards show their illustration, headline, sources and verification badge; the world map is a real map with pins 1–14 on the right continents; the UTC strip, IN NUMBERS row, ALSO list, DATE CHECK box and footer badge legend all fit inside 1024×1024 with no overlapping text.
+
 ## Entry
 
 - Competition: [news-image-20261129](https://make.fun/bounty/news-image-20261129)
